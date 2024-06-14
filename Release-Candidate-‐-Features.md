@@ -1,5 +1,3 @@
-Welcome to the ePanchayat wiki!
-
 For initial release candidate we will target below features:
 * Master reference data - CRUD
 * User on-boarding
